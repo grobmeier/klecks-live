@@ -8,6 +8,8 @@ Viewers follow your ink as you draw, along with zoom, pan, rotation, mirroring
 and applied edits. They see the drawing area without editor controls. Use it for
 lessons, demonstrations, workshops or a shared viewer window in a video meeting.
 
+[Support my work on presenter and audience views](https://github.com/sponsors/grobmeier) · [Discuss paid support](mailto:cg@grobmeier.de?subject=klecks-live%20support)
+
 ## Features
 
 - Klecks drawing tools, layers, filters, undo and redo.
